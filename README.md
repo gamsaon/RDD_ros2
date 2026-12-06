@@ -1,7 +1,8 @@
 # RDD_ros2
 
-RDD 로봇의 모델, Gazebo 시뮬레이션과 내비게이션 구성을 담은 ROS 2 저장소입니다.
-Ubuntu 22.04 / ROS 2 Humble / Gazebo Classic 11을 기준으로 사용합니다.
+차체와 센서 모델을 ROS 2 Humble 환경에서 보려고 만든 RDD 시뮬레이션 자료입니다. `rdd_description`은 로봇 모델, `rdd_gazebo`는 가상 환경, `rdd_navigation`은 주행 설정입니다. 모델 파일을 받으려면 Git LFS가 필요합니다.
+
+저희가 제작한 실물 기체와 당시 로봇 PC에서 쓴 ROS Noetic 환경은 [rdd_robot](https://github.com/gamsaon/rdd_robot)에서 확인할 수 있습니다. 아래 실행 순서는 Gazebo용입니다.
 
 ## 처음 준비하기
 
